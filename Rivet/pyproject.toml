@@ -1,0 +1,36 @@
+[project]
+name = "pdfctx"
+version = "0.1.0"
+description = "Offline PDF/PPTX/DOCX context indexer + evidence-first Q&A extractor (no built-in LLM)"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "RLm4a" }]
+
+dependencies = [
+  "typer>=0.12",
+  "rich>=13.7",
+  "PyMuPDF>=1.24",
+  "pytesseract>=0.3.10",
+  "Pillow>=10.4",
+  "python-pptx>=1.0.2",
+  "pywin32>=306; platform_system=='Windows'",
+  "PyYAML>=6.0.1",
+]
+
+[project.scripts]
+pdfctx = "pdfctx.cli:app"
+
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build]
+include = ["src/pdfctx/**", "README.md", "HOWTO.md", "plans/**"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/pdfctx"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
