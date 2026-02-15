@@ -69,3 +69,23 @@ Interactive questioning (v1: minimal).
 ### `pdfctx export`
 
 Convert JSONL output to CSV (v1: minimal).
+
+### `pdfctx search`
+
+Google-style browsing: returns a ranked list of citeable snippets/windows for a query.
+
+Example:
+
+```bash
+pdfctx search <path-to-docs> --query "compressor stages" --out ./out/search.json --report ./out/search_report.md
+```
+
+Useful flags:
+
+- `--snippet-k`: number of snippets/windows to return
+- `--context-lines`: snippet window radius
+- `--only-tag review` / `--prefer-tag review`: restrict/bias ranking toward review material
+
+Output:
+
+- `search.json` contains ranked `snippets[]` with citations (doc/page/slide + line range + bbox list).

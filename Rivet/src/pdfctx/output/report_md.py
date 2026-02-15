@@ -27,8 +27,14 @@ def write_report_md(path: Path, records: list[dict[str, Any]]) -> None:
         for c in primary.get("citations", []):
             doc = c.get("doc")
             tag = ",".join(c.get("doc_tags") or [])
-            where = f"p.{c.get('page')}" if c.get("page") is not None else f"slide {c.get('slide')}"
-            lines.append(f"- {doc} ({where}; lines {c.get('line_start')}-{c.get('line_end')}; tags={tag})")
+            where = (
+                f"p.{c.get('page')}"
+                if c.get("page") is not None
+                else f"slide {c.get('slide')}"
+            )
+            lines.append(
+                f"- {doc} ({where}; lines {c.get('line_start')}-{c.get('line_end')}; tags={tag})"
+            )
         lines.append("")
         supports = r.get("supporting_excerpts") or []
         if supports:
@@ -41,13 +47,33 @@ def write_report_md(path: Path, records: list[dict[str, Any]]) -> None:
                 lines.append(s.get("text") or "")
                 lines.append("```")
                 lines.append("")
+                lines.append("**Citations**")
+                for c in s.get("citations", []):
+                    doc = c.get("doc")
+                    tag = ",".join(c.get("doc_tags") or [])
+                    where = (
+                        f"p.{c.get('page')}"
+                        if c.get("page") is not None
+                        else f"slide {c.get('slide')}"
+                    )
+                    lines.append(
+                        f"- {doc} ({where}; lines {c.get('line_start')}-{c.get('line_end')}; tags={tag})"
+                    )
+                lines.append("")
         fields = r.get("fields") or []
         if fields:
             lines.append("### Extracted fields (best-effort)")
             lines.append("")
             for f in fields:
                 lines.append(f"- **{f.get('name')}**: {f.get('value')}")
+                lines.append("")
+
+        warns = r.get("warnings") or []
+        if warns:
+            lines.append("### Warnings")
+            lines.append("")
+            for w in warns:
+                lines.append(f"- {w}")
             lines.append("")
 
     path.write_text("\n".join(lines), encoding="utf-8")
-

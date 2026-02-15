@@ -19,6 +19,19 @@ Design blueprint: [`plans/pdfctx-blueprint.md`](plans/pdfctx-blueprint.md)
 4. Ask questions from a markdown file
    - `pdfctx ask "C:\\Users\\RLm4a\\Downloads\\CARS  Exam1 Material" --questions ./questions.md --out ./out/results.jsonl --report ./out/report.md`
 
+## Search (Google-style browsing)
+
+Use this when you want a ranked list of citeable snippets/pages (LMNotebook-like), rather than strict Q&A.
+
+Example:
+
+- `pdfctx search "C:\\Users\\RLm4a\\Downloads\\CARS  Exam1 Material" --query "compressor stages" --out ./out/search.json --report ./out/search_report.md`
+
+Notes:
+
+- `search.json` contains `snippets[]` where each snippet has `citations[]` including doc + page/slide + line range + bbox list.
+- Use `--only-tag review` / `--prefer-tag review` to bias ranking toward review material.
+
 ## Bold/emphasis context (new)
 
 `pdfctx bold` scans the existing index for **native-text lines** that appear **bold/emphasized** and returns a context window around them.

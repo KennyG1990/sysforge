@@ -63,5 +63,14 @@ def load_questions(path: Path) -> dict:
         if s.endswith("?"):
             questions.append(_strip_md_prefix(s))
 
-    return {"questions": questions, "defaults": defaults, "per_question": per_question}
+    # Normalize per-question overrides
+    # - allow `query` override to separate retrieval query from displayed question
+    for _idx, ov in list(per_question.items()):
+        if not isinstance(ov, dict):
+            per_question.pop(_idx, None)
+            continue
+        qv = ov.get("query")
+        if qv is not None and not isinstance(qv, str):
+            ov.pop("query", None)
 
+    return {"questions": questions, "defaults": defaults, "per_question": per_question}

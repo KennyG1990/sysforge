@@ -43,8 +43,8 @@ def _native_lines(page: fitz.Page) -> list[dict]:
         for b in raw.get("blocks", []) or []:
             for ln in b.get("lines", []) or []:
                 for sp in ln.get("spans", []) or []:
-                    font = (sp.get("font") or "")
-                    for ch in (sp.get("chars") or []):
+                    font = sp.get("font") or ""
+                    for ch in sp.get("chars") or []:
                         # chars typically include bbox; but we can't reliably map char→word.
                         # Instead, map span bbox+text to font for fallback.
                         pass
@@ -63,6 +63,7 @@ def _native_lines(page: fitz.Page) -> list[dict]:
         spans = []
 
     lines = []
+
     def _span_is_bold(font_name: str) -> bool:
         f = (font_name or "").lower()
         return ("bold" in f) or ("black" in f) or ("semibold" in f) or ("demibold" in f)
@@ -91,7 +92,7 @@ def _native_lines(page: fitz.Page) -> list[dict]:
                 # AABB overlap
                 if sx1 < x0 or sx0 > x1 or sy1 < y0 or sy0 > y1:
                     continue
-                stxt = (sp.get("text") or "")
+                stxt = sp.get("text") or ""
                 if not stxt.strip():
                     continue
                 f = sp.get("font") or ""
@@ -133,15 +134,20 @@ def _native_lines(page: fitz.Page) -> list[dict]:
         )
 
     # Deterministic line_index assignment
-    lines_sorted = sorted(lines, key=lambda d: (d["bbox"][1], d["bbox"][0], d["bbox"][3], d["bbox"][2]))
+    lines_sorted = sorted(
+        lines, key=lambda d: (d["bbox"][1], d["bbox"][0], d["bbox"][3], d["bbox"][2])
+    )
     for i, ln in enumerate(lines_sorted, start=1):
         ln["line_index"] = i
     return lines_sorted
 
 
-def index_pdf(*, db: Db, doc_id: str, pdf_path: Path, ocr_cfg: OcrConfig) -> int:
+def index_pdf(
+    *, db: Db, doc_id: str, pdf_path: Path, ocr_cfg: OcrConfig
+) -> tuple[int, dict[str, int]]:
     doc = fitz.open(str(pdf_path))
     total_lines = 0
+    diag = {"ocr_pages": 0}
     for i in range(doc.page_count):
         page = doc.load_page(i)
         page_number = i + 1
@@ -171,6 +177,7 @@ def index_pdf(*, db: Db, doc_id: str, pdf_path: Path, ocr_cfg: OcrConfig) -> int
             lines = ocr_page_to_lines(page=page, dpi=ocr_cfg.dpi, lang=ocr_cfg.lang)
             source = "ocr"
             coord_system = "pdf_points"
+            diag["ocr_pages"] += 1
         else:
             lines = _native_lines(page)
             source = "native"
@@ -186,7 +193,12 @@ def index_pdf(*, db: Db, doc_id: str, pdf_path: Path, ocr_cfg: OcrConfig) -> int
             bold_text = ln.get("bold_text")
             font_name = ln.get("font_name")
             font_size = ln.get("font_size")
-            line_id = stable_line_id(doc_id=doc_id, container=str(page_number), line_index=line_index, source=source)
+            line_id = stable_line_id(
+                doc_id=doc_id,
+                container=str(page_number),
+                line_index=line_index,
+                source=source,
+            )
             cur = db.execute(
                 "INSERT INTO lines(line_id, doc_id, page_number, slide_number, line_index, source, is_bold, bold_ratio, bold_text, font_name, font_size, text, x0, y0, x1, y1, confidence, coord_system) "
                 "VALUES(?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
@@ -218,5 +230,4 @@ def index_pdf(*, db: Db, doc_id: str, pdf_path: Path, ocr_cfg: OcrConfig) -> int
             )
             total_lines += 1
 
-    return total_lines
-
+    return total_lines, diag

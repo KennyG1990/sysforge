@@ -40,7 +40,12 @@ def _insert_line(
     image_bbox: Optional[tuple[float, float, float, float]] = None,
     image_local_bbox: Optional[tuple[float, float, float, float]] = None,
 ) -> int:
-    line_id = stable_line_id(doc_id=doc_id, container=f"slide:{slide_number}", line_index=line_index, source=source)
+    line_id = stable_line_id(
+        doc_id=doc_id,
+        container=f"slide:{slide_number}",
+        line_index=line_index,
+        source=source,
+    )
     x0, y0, x1, y1 = bbox
     cur = db.execute(
         "INSERT INTO lines(line_id, doc_id, page_number, slide_number, line_index, source, is_bold, bold_ratio, bold_text, font_name, font_size, text, x0, y0, x1, y1, confidence, coord_system, shape_id, shape_type, image_x0, image_y0, image_x1, image_y1, image_lx0, image_ly0, image_lx1, image_ly1) "
@@ -84,9 +89,12 @@ def _insert_line(
     return 1
 
 
-def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> int:
+def index_pptx(
+    *, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig
+) -> tuple[int, dict[str, int]]:
     prs = Presentation(str(pptx_path))
     total_lines = 0
+    diag = {"ocr_slides": 0, "ocr_images": 0, "ocr_images_skipped": 0}
     slide_width = int(prs.slide_width)
     slide_height = int(prs.slide_height)
 
@@ -107,6 +115,7 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
         pending: list[dict] = []
 
         # Shapes
+        slide_had_image_ocr = False
         for shape in slide.shapes:
             sid = str(getattr(shape, "shape_id", "")) or None
             bbox = _emu_bbox(shape)
@@ -132,7 +141,7 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
                     font_names: set[str] = set()
                     font_sizes: set[float] = set()
                     for r in p.runs:
-                        rt = (r.text or "")
+                        rt = r.text or ""
                         if not rt:
                             continue
                         total += len(rt)
@@ -148,7 +157,13 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
                                 pass
 
                     bold_ratio = (bold / total) if total > 0 else None
-                    is_bold = 1 if (bold_ratio is not None and bold_ratio >= 0.5) else 0 if bold_ratio is not None else None
+                    is_bold = (
+                        1
+                        if (bold_ratio is not None and bold_ratio >= 0.5)
+                        else 0
+                        if bold_ratio is not None
+                        else None
+                    )
                     font_name = next(iter(font_names)) if len(font_names) == 1 else None
                     font_size = next(iter(font_sizes)) if len(font_sizes) == 1 else None
 
@@ -215,7 +230,7 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
                             font_names: set[str] = set()
                             font_sizes: set[float] = set()
                             for run in p.runs:
-                                rt = (run.text or "")
+                                rt = run.text or ""
                                 if not rt:
                                     continue
                                 total += len(rt)
@@ -230,9 +245,19 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
                                     except Exception:
                                         pass
                             bold_ratio = (bold / total) if total > 0 else None
-                            is_bold = 1 if (bold_ratio is not None and bold_ratio >= 0.5) else 0 if bold_ratio is not None else None
-                            font_name = next(iter(font_names)) if len(font_names) == 1 else None
-                            font_size = next(iter(font_sizes)) if len(font_sizes) == 1 else None
+                            is_bold = (
+                                1
+                                if (bold_ratio is not None and bold_ratio >= 0.5)
+                                else 0
+                                if bold_ratio is not None
+                                else None
+                            )
+                            font_name = (
+                                next(iter(font_names)) if len(font_names) == 1 else None
+                            )
+                            font_size = (
+                                next(iter(font_sizes)) if len(font_sizes) == 1 else None
+                            )
                             pending.append(
                                 {
                                     "text": ptext,
@@ -257,7 +282,16 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
                 if img_bytes:
                     from pdfctx.ingest.pptx_ocr import ocr_image_bytes_to_lines
 
-                    ocr_lines = ocr_image_bytes_to_lines(img_bytes=img_bytes, lang=ocr_cfg.lang)
+                    before = len(pending)
+                    ocr_lines = ocr_image_bytes_to_lines(
+                        img_bytes=img_bytes, lang=ocr_cfg.lang
+                    )
+                    if ocr_lines:
+                        diag["ocr_images"] += 1
+                        slide_had_image_ocr = True
+                    else:
+                        # Most common cause: unsupported WMF/EMF or decode failure.
+                        diag["ocr_images_skipped"] += 1
                     for ol in ocr_lines:
                         pending.append(
                             {
@@ -279,7 +313,12 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
             ntext = (ntf.text or "").strip()
             if ntext:
                 # Notes don't have a real bbox; put them at bottom margin deterministically.
-                x0, y0, x1, y1 = (0.0, float(slide_height) * 0.85, float(slide_width), float(slide_height))
+                x0, y0, x1, y1 = (
+                    0.0,
+                    float(slide_height) * 0.85,
+                    float(slide_width),
+                    float(slide_height),
+                )
                 for line in [t.strip() for t in ntext.splitlines() if t.strip()]:
                     pending.append(
                         {
@@ -294,7 +333,10 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
             pass
 
         # Sort for deterministic line_index.
-        pending_sorted = sorted(pending, key=lambda d: (d["bbox"][1], d["bbox"][0], d.get("shape_type") or ""))
+        pending_sorted = sorted(
+            pending,
+            key=lambda d: (d["bbox"][1], d["bbox"][0], d.get("shape_type") or ""),
+        )
         for li, ln in enumerate(pending_sorted, start=1):
             total_lines += _insert_line(
                 db=db,
@@ -316,5 +358,7 @@ def index_pptx(*, db: Db, doc_id: str, pptx_path: Path, ocr_cfg: OcrConfig) -> i
                 image_local_bbox=ln.get("image_local_bbox"),
             )
 
-    return total_lines
+        if slide_had_image_ocr:
+            diag["ocr_slides"] += 1
 
+    return total_lines, diag
