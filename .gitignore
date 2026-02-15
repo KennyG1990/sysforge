@@ -20,3 +20,7 @@ Thumbs.db
 .pdfctx-cache/
 run.log
 
+# Roo/KiloCode artifacts
+.kilocode/
+Rivet/out/
+
