@@ -1,0 +1,630 @@
+================================================================================
+                        SYSFORGE PROCESS SECURITY SCAN
+================================================================================
+
+Total Processes Scanned: 309
+
+--- HIGH RISK (24) ---
+[25416] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[10628] language_server_windows_x64.exe | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\resources\app\extensions\antigravity\bin\language_server_windows_x64.exe
+[ 2920] MemCompression            | Unsigned/Invalid          | WARNING: Signature error: Unknown
+        Path: MemCompression
+[19764] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[12212] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[13228] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[ 6880] WhatsApp.Root.exe         | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Program Files\WindowsApps\5319275A.WhatsAppDesktop_2.2607.106.0_x64__cv1g1gvanyjgm\WhatsApp.Root.exe
+[23004] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[ 9032] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[24412] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[27204] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[ 8556] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[  184] Registry                  | Unsigned/Invalid          | WARNING: Signature error: Unknown
+        Path: Registry
+[ 9076] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[22508] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[22520] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[23500] pyrefly.exe               | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\.antigravity\extensions\meta.pyrefly-0.51.0-win32-x64\bin\pyrefly.exe
+[19728] WidgetService.exe         | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Program Files\WindowsApps\Microsoft.WidgetsPlatformRuntime_1.6.14.0_x64__8wekyb3d8bbwe\WidgetService\WidgetService.exe
+[ 1916] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[26372] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[11072] ruff.exe                  | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\.antigravity\extensions\charliermarsh.ruff-2026.36.0-win32-x64\bundled\libs\bin\ruff.exe
+[26080] AntigravitySetup-stable-135ccf460c67c4b900dc10aa71c978f27d78601c.tmp | Unsigned/Invalid          | WARNING: Running from suspicious location: \AppData\Local\Temp, Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Temp\is-LGDAN.tmp\AntigravitySetup-stable-135ccf460c67c4b900dc10aa71c978f27d78601c.tmp
+[28368] Antigravity.exe           | Unsigned/Invalid          | WARNING: Unsigned executable
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Antigravity\Antigravity.exe
+[11444] AntigravitySetup-stable-135ccf460c67c4b900dc10aa71c978f27d78601c.exe | Google LLC                | WARNING: Running from suspicious location: \AppData\Local\Temp
+        Path: C:\Users\RLm4a\AppData\Local\Temp\antigravity-stable-user-x64\AntigravitySetup-stable-135ccf460c67c4b900dc10aa71c978f27d78601c.exe
+
+--- MEDIUM RISK (0) ---
+None
+
+--- NO RISK (285) ---
+[13148] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[11856] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[10796] MsMpEng.exe               | Signed by: Microsoft Windows Publisher
+        Path: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26020.6-0\MsMpEng.exe
+[25936] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[20228] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 9540] explorer.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\explorer.exe
+[28112] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[23060] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[26724] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[30264] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[11584] powershell.exe            | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+[23288] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[21328] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[25496] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 8064] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[24992] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[27292] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[30008] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[19180] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[27480] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[22456] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 8956] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[27896] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[16684] python.exe                | Signed by: Python Software Foundation
+        Path: C:\Users\RLm4a\AppData\Local\Programs\Python\Python311\python.exe
+[22668] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[27792] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 1264] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1748] dwm.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\dwm.exe
+[19236] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[12608] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+[ 7824] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[24952] logioptionsplus_agent.exe | Signed by: Logitech Inc
+        Path: C:\Program Files\LogiOptionsPlus\logioptionsplus_agent.exe
+[ 4216] CCleaner_service.exe      | Signed by: Gen Digital Inc.
+        Path: C:\Program Files\Piriform\CCleaner 7\CCleaner_service.exe
+[11088] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[ 3552] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 4872] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3540] bdvpnService.exe          | Signed by: Bitdefender SRL
+        Path: C:\Program Files\Bitdefender\Bitdefender VPN\bdvpnService.exe
+[30172] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 6624] WmiPrvSE.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\wbem\WmiPrvSE.exe
+[ 3352] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2340] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4224] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4176] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1428] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[20800] olk.exe                   | Signed by: Microsoft Corporation
+        Path: C:\Program Files\WindowsApps\Microsoft.OutlookForWindows_1.2026.225.400_x64__8wekyb3d8bbwe\olk.exe
+[ 7548] cowork-svc.exe            | Signed by: "Anthropic
+        Path: C:\Program Files\WindowsApps\Claude_1.1.7714.0_x64__pzs8sxrjxfjjc\app\resources\cowork-svc.exe
+[11920] StartMenuExperienceHost.exe | Signed by: Microsoft Windows
+        Path: C:\Windows\SystemApps\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\StartMenuExperienceHost.exe
+[16084] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 6328] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[11944] SearchHost.exe            | Signed by: Microsoft Windows
+        Path: C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\SearchHost.exe
+[ 3144] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 8380] sihost.exe                | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\sihost.exe
+[12040] Widgets.exe               | Signed by: Microsoft Windows
+        Path: C:\Program Files\WindowsApps\MicrosoftWindows.Client.WebExperience_526.1202.40.0_x64__cw5n1h2txyewy\Dashboard\Widgets.exe
+[ 4276] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1116] lsass.exe                 | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\lsass.exe
+[ 8836] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 7040] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[ 6752] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[13388] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+[13496] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+[28612] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 1412] SearchIndexer.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\SearchIndexer.exe
+[ 3256] ctfmon.exe                | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\ctfmon.exe
+[12112] RuntimeBroker.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\RuntimeBroker.exe
+[ 1064] services.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\services.exe
+[ 5384] dasHost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\dasHost.exe
+[ 3760] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4100] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[  348] RuntimeBroker.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\RuntimeBroker.exe
+[ 1136] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2676] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 6476] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4072] AcerEZService.exe         | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\ezservicecomponent.inf_amd64_b8ac8921d0de9689\AcerEZService.exe
+[ 6292] WmiPrvSE.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\wbem\WmiPrvSE.exe
+[21332] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 3000] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4264] OneApp.IGCC.WinService.exe | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\igcc_dch.inf_amd64_496e6907d9baf955\OneApp.IGCC.WinService.exe
+[ 7096] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[11212] NisSrv.exe                | Signed by: Microsoft Windows Publisher
+        Path: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26020.6-0\NisSrv.exe
+[ 2668] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3932] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4108] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 6388] taskhostw.exe             | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\taskhostw.exe
+[ 3608] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[22536] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[17136] StorPSCTL.exe             | Signed by: Acer Incorporated
+        Path: C:\Program Files\Acer\StorPSCTL\StorPSCTL.exe
+[ 8412] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1864] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[20916] ShellHost.exe             | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\ShellHost.exe
+[19620] MpDefenderCoreService.exe | Signed by: Microsoft Windows Publisher
+        Path: C:\ProgramData\Microsoft\Windows Defender\Platform\4.18.26020.6-0\MpDefenderCoreService.exe
+[ 7648] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 8452] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[12172] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1480] SecurityHealthService.exe | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\SecurityHealthService.exe
+[13868] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+[ 2216] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4892] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[10192] CrossDeviceResume.exe     | Signed by: Microsoft Windows
+        Path: C:\Windows\SystemApps\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\CrossDeviceResume.exe
+[ 2756] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[22684] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 6072] ApplicationFrameHost.exe  | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\ApplicationFrameHost.exe
+[ 1700] AcerQAAgent.exe           | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\AcerQAAgent.exe
+[ 2240] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[20596] taskhostw.exe             | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\taskhostw.exe
+[ 3712] spoolsv.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\spoolsv.exe
+[ 4588] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4696] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[30820] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 4524] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 7256] AggregatorHost.exe        | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\AggregatorHost.exe
+[ 8780] SpotifyWidgetProvider.exe | Signed by: Spotify AB
+        Path: C:\Program Files\WindowsApps\SpotifyAB.SpotifyMusic_1.284.476.0_x64__zpdnekdrzrea0\SpotifyWidgetProvider.exe
+[ 7960] unsecapp.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\wbem\unsecapp.exe
+[31128] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 9140] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[10648] AQAUserPS.exe             | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Program Files\AcerQAAgent\AQAUserPS.exe
+[ 3896] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[19296] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[17472] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[30344] unsecapp.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\wbem\unsecapp.exe
+[19500] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 1484] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[17808] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4056] AcerCCAgent.exe           | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\AcerCCAgent.exe
+[21480] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[11428] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[ 5192] HPPrintScanDoctorService.exe | Signed by: HP Inc.
+        Path: C:\Program Files\HPPrintScanDoctor\HPPrintScanDoctorService.exe
+[16192] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 6736] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[21156] RuntimeBroker.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\RuntimeBroker.exe
+[ 2416] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[24824] logioptionsplus_appbroker.exe | Signed by: Logitech Inc
+        Path: C:\Program Files\LogiOptionsPlus\logioptionsplus_appbroker.exe
+[ 2012] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1676] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[19860] powershell.exe            | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+[ 9512] powershell.exe            | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+[20200] powershell.exe            | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+[17556] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 6520] dasHost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\dasHost.exe
+[19220] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[26756] dllhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\dllhost.exe
+[13668] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+[23036] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3528] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1648] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[26904] RuntimeBroker.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\RuntimeBroker.exe
+[ 4080] AcerServiceWrapper.exe    | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerservicecomponent.inf_amd64_dc983e19363ee831\AcerServiceWrapper.exe
+[15208] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[21388] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[12208] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4460] ipf_uf.exe                | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\ipf_cpu.inf_amd64_c493e10bcfd25250\ipf_uf.exe
+[ 2992] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[27744] RuntimeBroker.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\RuntimeBroker.exe
+[ 7712] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1984] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4772] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[16380] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[17288] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[15636] logioptionsplus_updater.exe | Signed by: Logitech Inc
+        Path: C:\Program Files\LogiOptionsPlus\logioptionsplus_updater.exe
+[21400] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[10112] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[23076] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[ 3644] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[16592] RuntimeBroker.exe         | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\RuntimeBroker.exe
+[ 4280] wlanext.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\wlanext.exe
+[ 2748] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3372] AcerSystemCentralService.exe | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\sysmonitorservice.inf_amd64_58adec8bbcd5aac3\x64\AcerSystemCentralService.exe
+[ 4376] IntelAudioService.exe     | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\intcoed.inf_amd64_dd2e51a3073bf127\AS\IAS\IntelAudioService.exe
+[ 5812] AcerService.exe           | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerservicecomponent.inf_amd64_dc983e19363ee831\AcerService.exe
+[20892] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3836] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[  692] csrss.exe                 | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\csrss.exe
+[16520] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2764] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[11804] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4408] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2224] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 8576] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1108] LsaIso.exe                | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\LsaIso.exe
+[ 3208] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1532] WUDFHost.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WUDFHost.exe
+[ 3536] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[20040] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2196] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 7864] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1192] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4016] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2556] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2740] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[20968] powershell.exe            | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe
+[ 1888] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4964] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[27596] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[ 3264] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[17304] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4304] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[  952] csrss.exe                 | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\csrss.exe
+[19468] crashpad_handler.exe      | Signed by: Spotify AB
+        Path: C:\Program Files\WindowsApps\SpotifyAB.SpotifyMusic_1.284.476.0_x64__zpdnekdrzrea0\crashpad_handler.exe
+[22184] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 1664] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 7608] CCleaner.exe              | Signed by: Gen Digital Inc.
+        Path: C:\Program Files\Piriform\CCleaner 7\CCleaner.exe
+[ 2284] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3828] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[22752] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 2184] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 4064] AcerDIAgent.exe           | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\AcerDIAgent.exe
+[ 4448] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[  672] codex.exe                 | Signed by: "OpenAI OpCo
+        Path: C:\Users\RLm4a\.antigravity\extensions\openai.chatgpt-0.4.79-win32-x64\bin\windows-x86_64\codex.exe
+[20768] chrome.exe                | Signed by: Google LLC
+        Path: C:\Program Files\Google\Chrome\Application\chrome.exe
+[ 9168] ipf_helper.exe            | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\ipf_cpu.inf_amd64_c493e10bcfd25250\ipf_helper.exe
+[12740] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\145.0.3800.97\msedgewebview2.exe
+[ 1956] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[ 3656] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[15596] msedgewebview2.exe        | Signed by: Microsoft Corporation
+        Path: C:\Program Files (x86)\Microsoft\EdgeWebView\Application\146.0.3856.72\msedgewebview2.exe
+[19832] olkexthost.exe            | Signed by: Microsoft Corporation
+        Path: C:\Program Files\WindowsApps\Microsoft.OutlookForWindows_1.2026.225.400_x64__8wekyb3d8bbwe\olkexthost.exe
+[ 4800] svchost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\svchost.exe
+[  740] wininit.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\wininit.exe
+[ 5928] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[ 8056] ADESv2BW.exe              | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerdeviceenablingservicecomponent.inf_amd64_0a9a6f50fc73b215\ADESv2BW.exe
+[10472] AcerSysHardwareService.exe | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\sysmonitorservice.inf_amd64_58adec8bbcd5aac3\x64\AcerSysHardwareService.exe
+[11248] RtkAudUService64.exe      | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_9b2689b4e3586127\RtkAudUService64.exe
+[ 1044] winlogon.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\winlogon.exe
+[ 4088] AcerPixyService.exe       | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerartaimmxdrivercomponent.inf_amd64_263409b7d8b5c3fa\AcerPixyService.exe
+[ 7580] AcerSysMonitorService.exe | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\sysmonitorservice.inf_amd64_58adec8bbcd5aac3\x64\AcerSysMonitorService.exe
+[ 4688] RtkAudUService64.exe      | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_9b2689b4e3586127\RtkAudUService64.exe
+[ 4048] AcerGAICameraService.exe  | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acergaicameracomponent.inf_amd64_96e61d1a348ad182\AcerGAICameraService.exe
+[ 1736] WUDFHost.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WUDFHost.exe
+[ 4032] AAADSvc.exe               | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerartaimmxdrivercomponent.inf_amd64_263409b7d8b5c3fa\AAADSvc.exe
+[ 4040] ARTAimmxService.exe       | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerartaimmxdrivercomponent.inf_amd64_263409b7d8b5c3fa\ARTAimmxService.exe
+[ 4344] ipfsvc.exe                | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\dtt_sw.inf_amd64_4a0efaf978352e5b\ipfsvc.exe
+[10552] ACCUserPS.exe             | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Program Files\AcerCCAgent\ACCUserPS.exe
+[26288] backgroundTaskHost.exe    | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\backgroundTaskHost.exe
+[ 1296] WUDFHost.exe              | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\WUDFHost.exe
+[ 4024] ADESv2Svc.exe             | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\acerdeviceenablingservicecomponent.inf_amd64_0a9a6f50fc73b215\ADESv2Svc.exe
+[ 9292] SecurityHealthSystray.exe | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\SecurityHealthSystray.exe
+[16788] vmcompute.exe             | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\vmcompute.exe
+[23340] MoNotificationUx.exe      | Signed by: Microsoft Windows
+        Path: C:\Windows\UUS\Packages\Preview\amd64\MoNotificationUx.exe
+[ 1876] IntelCpHDCPSvc.exe        | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\iigd_dch.inf_amd64_c73cfa60d516cb00\IntelCpHDCPSvc.exe
+[18188] RtkAudUService64.exe      | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\realtekservice.inf_amd64_9b2689b4e3586127\RtkAudUService64.exe
+[ 4512] jhi_service.exe           | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\dal.inf_amd64_af50fdb80983f7bc\jhi_service.exe
+[ 4728] RstMwService.exe          | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\iastorvd.inf_amd64_346bd04e375689ec\RstMwService.exe
+[20620] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[21756] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[10480] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[13116] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[25708] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[27524] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[ 3188] armsvc.exe                | Signed by: Adobe Inc.
+        Path: C:\Program Files (x86)\Common Files\Adobe\ARM\1.0\armsvc.exe
+[ 4660] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[ 1312] fontdrvhost.exe           | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\fontdrvhost.exe
+[ 1320] fontdrvhost.exe           | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\fontdrvhost.exe
+[ 4884] WMIRegistrationService.exe | Signed by: Microsoft Windows Hardware Compatibility Publisher
+        Path: C:\Windows\System32\DriverStore\FileRepository\mewmiprov.inf_amd64_d51901c26227fb29\WMIRegistrationService.exe
+[ 7336] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[ 7468] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[ 8852] UserOOBEBroker.exe        | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\oobe\UserOOBEBroker.exe
+[ 9820] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[13424] dasHost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\dasHost.exe
+[15944] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[21980] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[ 5416] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[10776] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[11720] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[18640] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[20716] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[22436] ShellExperienceHost.exe   | Signed by: Microsoft Windows
+        Path: C:\Windows\SystemApps\ShellExperienceHost_cw5n1h2txyewy\ShellExperienceHost.exe
+[23864] LockApp.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\SystemApps\Microsoft.LockApp_cw5n1h2txyewy\LockApp.exe
+[25028] SystemSettings.exe        | Signed by: Microsoft Windows
+        Path: C:\Windows\ImmersiveControlPanel\SystemSettings.exe
+[25928] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[25956] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[26908] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[28504] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[28700] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[29180] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[29660] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[29672] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[ 9252] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[ 9388] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[10344] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[21580] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[23160] conhost.exe               | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\conhost.exe
+[24228] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[24896] node.exe                  | Signed by: OpenJS Foundation
+        Path: C:\Program Files\nodejs\node.exe
+[25436] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[28852] cmd.exe                   | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\cmd.exe
+[  660] smss.exe                  | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\smss.exe
+[ 7900] NgcIso.exe                | Signed by: Microsoft Windows
+        Path: C:\Windows\System32\NgcIso.exe
