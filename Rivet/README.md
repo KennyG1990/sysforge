@@ -14,10 +14,10 @@ Design blueprint: [`plans/pdfctx-blueprint.md`](plans/pdfctx-blueprint.md)
    - `python -m pip install -e .`
 
 3. Index a folder
-   - `pdfctx index "C:\\Users\\RLm4a\\Downloads\\CARS  Exam1 Material" --recursive`
+   - `pdfctx index "%USERPROFILE%/Downloads/Sample Documents" --recursive`
 
 4. Ask questions from a markdown file
-   - `pdfctx ask "C:\\Users\\RLm4a\\Downloads\\CARS  Exam1 Material" --questions ./questions.md --out ./out/results.jsonl --report ./out/report.md`
+   - `pdfctx ask "%USERPROFILE%/Downloads/Sample Documents" --questions ./questions.md --out ./out/results.jsonl --report ./out/report.md`
 
 ## Search (Google-style browsing)
 
@@ -25,7 +25,7 @@ Use this when you want a ranked list of citeable snippets/pages (LMNotebook-like
 
 Example:
 
-- `pdfctx search "C:\\Users\\RLm4a\\Downloads\\CARS  Exam1 Material" --query "compressor stages" --out ./out/search.json --report ./out/search_report.md`
+- `pdfctx search "%USERPROFILE%/Downloads/Sample Documents" --query "compressor stages" --out ./out/search.json --report ./out/search_report.md`
 
 Notes:
 
